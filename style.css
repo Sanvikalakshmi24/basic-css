@@ -1,0 +1,142 @@
+/* ---------- BASIC RESET ---------- */
+body {
+    font-family:'Times New Roman';
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* ---------- LOGO ---------- */
+img {
+    display: block;              /* display type */
+    margin: 10px auto;
+    width: 60px;
+}
+.img{
+    text-align: left;
+}
+
+/* ---------- HEADER ---------- */
+header {
+    background-color: #003366;   /* background color */
+    color: white;                /* named color */
+    text-align: center;          /* text alignment */
+    padding: 20px;
+}
+
+/* ---------- NAVIGATION ---------- */
+nav a {
+    color: white;
+    text-decoration: none;       /* text decoration */
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {                    /* pseudo-class */
+    text-decoration: underline;
+    color: #ffcc00;
+}
+
+/* ---------- HEADINGS ---------- */
+h1 {
+    font-size: 32px;
+    letter-spacing: 2px;         /* letter spacing */
+}
+
+h2 {
+    color: #256eb7;
+    text-transform: uppercase;   /* text transform */
+}
+h3{
+    color: #c2d5e8
+    text-transform: uppercase;
+}
+/* ---------- SECTIONS ---------- */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;               /* box model */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* ---------- VIDEO ---------- */
+video {
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+}
+
+/* ---------- FORM ---------- */
+form {
+    background-color: #3084c5;
+    padding: 20px;
+    border: 1px solid #1b29cb;
+}
+
+label {
+    font-weight: bold;
+}
+
+/* ---------- INPUT ELEMENTS ---------- */
+input[type="text"],
+input[type="number"],
+input[type="tel"],
+input[type="email"],
+select,
+textarea {
+    width: 50%;
+    padding: 4px;
+    margin-top: 3px;
+    margin-bottom: 10px;
+    border: 1px solid #999;
+}
+
+/* ---------- BUTTONS ---------- */
+input[type="submit"],
+input[type="reset"] {
+    background-color: #003366;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #2daa00;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    nav a {
+        display: block;          /* responsive layout */
+        margin: 10px 0;
+    }
+
+    video {
+        width: 50%;
+    }
+}
